@@ -1,0 +1,96 @@
+body {
+  background: linear-gradient(135deg, #1e3c72, #8e44ad);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+}
+
+
+.btn {
+  padding: 10px;
+  background-color: #8e44ad;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 0px;
+  transition-duration: 1s;
+}
+
+
+.btn:hover {
+  background-color: #6f2c91;
+  color: white;
+
+}
+.cards{
+    background-color:linear-gradient(135deg, #1e3c72, #8e44ad) ;
+    color: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: initial ;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.card{
+    background-color: #8e44ad;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 10px;
+    width: 200px;
+    flex-direction: initial ;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.footer1{
+    background-color: #1e3c72;
+    color:white;
+    padding: 10px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.body2{
+    background-color:linear-gradient(135deg, #1e3c72, #8e44ad);
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+    color: white;
+    font-family: Arial,sans-serif;
+}
+
+.header h3{
+
+    color: azure;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 40px;
+    text-align: left;
+
+}
+
+.header {
+       color: azure;
+       font-family: Georgia, 'Times New Roman', Times, serif;
+       text-align: center;
+}
+a{
+  color: black;
+}
+
+.footer2{
+    background-color: white;
+    color: black;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
